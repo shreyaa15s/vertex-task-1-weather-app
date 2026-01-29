@@ -24,7 +24,7 @@
 ---
 
 ## 🔗 Live Preview
-(If deployed later on GitHub Pages)
+https://github.com/shreyaa15s/vertex-task-1-weather-app/deployments/github-pages
 
 ---
 
